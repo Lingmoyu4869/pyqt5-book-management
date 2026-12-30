@@ -1,0 +1,39 @@
+# Python 缓存与字节码
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 打包 / 构建产物（PyInstaller、setuptools 等）
+build/
+dist/
+*.egg-info/
+*.spec
+
+# PyQt / Qt Designer 相关
+*.ui~
+*.qrc~
+# resource_rc.py 由 pyrcc5 resource.qrc -o resource_rc.py 生成
+# 若不想把自动生成的大文件入库，可取消下面这一行的注释：
+# *_rc.py
+
+# 本地运行数据：明文存放用户名与密码，不要提交
+**/files/users.txt
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+desktop.ini
